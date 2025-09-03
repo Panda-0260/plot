@@ -221,7 +221,7 @@ def plot_thz(td_all, fft_all):
 def plot_spectro1(df):
     fig, ax = plt.subplots(figsize=(20, 12), dpi=150)
 
-    for i, name in df["file_name"].unique():
+    for i, name in enumerate(df["file_name"].unique()):
         df_file = df[df["file_name"] == name]
 
         # ✅ กรองเฉพาะ Wavenumber >= 350
